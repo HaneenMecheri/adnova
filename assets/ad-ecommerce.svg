@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="GlowLab skincare e-commerce creative">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A102A"/>
+      <stop offset=".42" stop-color="#C0266D"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFEDD5"/>
+      <stop offset="1" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="bottle2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD1E8" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#FFD1E8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="900" cy="130" r="250" fill="url(#glow)" filter="url(#blur)"/>
+  <circle cx="1130" cy="520" r="170" fill="#FDA4AF" opacity=".26" filter="url(#blur)"/>
+  <g opacity=".14" stroke="#fff" stroke-width="1.4">
+    <circle cx="930" cy="325" r="205" fill="none"/>
+    <circle cx="930" cy="325" r="290" fill="none"/>
+    <circle cx="930" cy="325" r="375" fill="none"/>
+  </g>
+  <ellipse cx="930" cy="560" rx="330" ry="38" fill="#2B0716" opacity=".4" filter="url(#blur)"/>
+  <g transform="translate(760 150)">
+    <rect x="78" y="330" width="330" height="94" rx="16" fill="#2B0716" opacity=".38"/>
+    <rect x="98" y="310" width="290" height="90" rx="14" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".16"/>
+  </g>
+  <g transform="translate(885 170)">
+    <rect x="0" y="90" width="112" height="250" rx="32" fill="url(#bottle)" stroke="#fff" stroke-opacity=".45"/>
+    <rect x="27" y="52" width="58" height="58" rx="12" fill="#FFF7ED"/>
+    <rect x="27" y="52" width="58" height="18" rx="9" fill="#FDBA74"/>
+    <rect x="18" y="188" width="76" height="82" rx="10" fill="#7C1D4A" opacity=".12"/>
+    <text x="56" y="218" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#7C1D4A">GLOW</text>
+    <text x="56" y="238" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#7C1D4A" opacity=".65">SERUM 30ML</text>
+  </g>
+  <g transform="translate(1010 240)">
+    <rect width="96" height="190" rx="26" fill="url(#bottle2)" stroke="#fff" stroke-opacity=".45"/>
+    <rect x="24" y="-28" width="48" height="48" rx="9" fill="#FFFBEB"/>
+    <rect x="18" y="106" width="60" height="62" rx="9" fill="#92400E" opacity=".12"/>
+    <text x="48" y="132" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#92400E">GLOW</text>
+    <text x="48" y="148" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" letter-spacing=".8" fill="#92400E" opacity=".65">BODY</text>
+  </g>
+  <g transform="translate(700 260)">
+    <circle cx="0" cy="0" r="54" fill="#FFF7ED" opacity=".14" stroke="#fff" stroke-opacity=".25"/>
+    <path d="M-4 -20c10 8 14 18 8 28-4 7-12 12-20 14 2-8 2-14-1-20 5-1 8-6 7-12-4 4-9 6-13 5 1-9 8-17 19-15z" fill="#FFEDD5"/>
+  </g>
+  <g transform="translate(92 88)">
+    <circle cx="22" cy="22" r="22" fill="#FFFFFF" fill-opacity=".12" stroke="#fff" stroke-opacity=".3"/>
+    <path d="M22 10l2.6 8.4H33l-6.8 5 2.6 8.4-6.8-5-6.8 5 2.6-8.4-6.8-5h8.4z" fill="#FFEDD5"/>
+    <text x="58" y="20" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">GLOWLAB</text>
+    <text x="58" y="40" fill="#fff" opacity=".6" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2.5">SKIN, SIMPLIFIED</text>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" fill="#fff">
+    <text x="92" y="330" font-size="24" font-weight="600" letter-spacing="1" opacity=".72">THE AUTUMN DROP · UP TO 40% OFF</text>
+    <text x="92" y="410" font-size="64" font-weight="700" letter-spacing="-1.5">Glow season</text>
+    <text x="92" y="480" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#FDE68A">is officially here.</text>
+    <rect x="92" y="522" width="200" height="3" rx="1.5" fill="#FDE68A"/>
+    <text x="92" y="572" font-size="20" opacity=".7">Clean formulas. Rituals made for real life.</text>
+  </g>
+</svg>
